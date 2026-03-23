@@ -1,0 +1,13 @@
+{
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "sales_db",
+    "user": "admin",
+    "password": "REDACTED"
+  },
+  "analysis": {
+    "forecast_months": 3,
+    "top_products_limit": 10
+  }
+}
